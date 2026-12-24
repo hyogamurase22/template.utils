@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
 vendor/
+apm_modules/
+apm.lock.yaml
 
 # Build outputs
 dist/
@@ -39,3 +41,4 @@ coverage/
 *.bak
 *.swp
 *~
+.rumdl_cache/

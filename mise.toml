@@ -1,0 +1,33 @@
+[tools]
+node = "24"
+prettier = "latest"
+"pypi:rumdl" = "latest"
+yamllint = "latest"
+jactionlint = "latest"
+
+[tasks.format]
+description = "Format files"
+run = [
+  "prettier --write .",
+  "rumdl check --fix .",
+]
+
+[tasks."format:check"]
+description = "Check formatting"
+run = "prettier --check ."
+
+[tasks."lint:markdown"]
+description = "Lint Markdown files"
+run = "rumdl check ."
+
+[tasks."lint:yaml"]
+description = "Lint YAML files"
+run = "yamllint ."
+
+[tasks."lint:actions"]
+description = "Lint GitHub Actions workflows"
+run = "arbitre"
+
+[tasks.lint]
+description = "Run all formatting and lint checks"
+depends = ["format:check", "lint:markdown", "lint:yaml", "lint:actions"]

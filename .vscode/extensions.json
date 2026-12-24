@@ -1,9 +1,3 @@
 {
-  "recommendations": [
-    "pkief.material-icon-theme",
-    "github.codespaces",
-    "ms-azuretools.vscode-docker",
-    "ms-azuretools.vscode-containers",
-    "ms-vscode-remote.remote-containers"
-  ]
+  "recommendations": ["editorconfig.editorconfig", "esbenp.prettier-vscode", "redhat.vscode-yaml"]
 }
