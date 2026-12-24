@@ -26,6 +26,7 @@ $RECYCLE.BIN/
 ### AI / APM ###
 .claude/settings.local.json
 apm_modules/
+.apm-local/
 
 ### Temporary ###
 tmp/
