@@ -1,107 +1,48 @@
-# Template for Utils
+# template.utils
 
-A comprehensive template repository for creating new GitHub projects with pre-configured development environment and best practices.
+汎用プロジェクト向けのテンプレートリポジトリ。`mise` によるツール・タスク管理、GitHub テンプレート、および APM（Agent Package Manager）による AI エージェント設定の土台を含む。
 
-## Features
+## 構成
 
-- **Cross-platform development support** - Configured for macOS, Windows, and Linux
-- **VS Code integration** - Pre-configured settings, extensions, and DevContainer support
-- **GitHub templates** - Issue and Pull Request templates for better project management
-- **Code formatting** - EditorConfig for consistent code style across editors
-- **Docker support** - DevContainer configuration for consistent development environments
+- `AGENTS.md` / `.claude/CLAUDE.md` — プロジェクト共通のエージェント向け指示
+- `apm.yml` / `.apm/` — APM 設定（対応ターゲット・MCP・スキル管理）
+- `mise.toml` — 開発ツールとタスク定義
+- `.github/` — Issue / PR テンプレート、CI ワークフロー、Dependabot 設定
+- `.vscode/` / `.editorconfig` — エディタ設定
+- `docs/` — ドキュメント置き場
+- `src/` — ソースコード置き場
 
-## What's Included
+## クイックスタート
 
-### Development Environment
-
-- `.editorconfig` - Consistent code formatting across different editors
-- `.vscode/` - VS Code specific settings and recommended extensions
-- `.devcontainer/` - Docker-based development environment configuration
-
-### GitHub Integration
-
-- `.github/ISSUE_TEMPLATE/` - Standardized issue templates
-- `.github/PULL_REQUEST_TEMPLATE.md` - Pull request template
-- `.github/workflows/` - Ready for CI/CD workflow configurations
-
-### Project Configuration
-
-- `.gitignore` - Comprehensive ignore rules for macOS, Windows, and Linux
-- `src/` - Source code directory structure
-
-## Getting Started
-
-1. **Use this template** - Click "Use this template" button on GitHub
-2. **Clone your new repository**
+1. GitHub の「Use this template」から新規リポジトリを作成し、クローンする
 
    ```bash
-   git clone https://github.com/yourusername/your-new-project.git
-   cd your-new-project
+   git clone <repo-url> <project-name>
+   cd <project-name>
    ```
 
-3. **Install dependencies**
+2. ツールとエージェント設定をセットアップする
 
    ```bash
-   npm install
+   mise trust
+   mise install
+   apm install
    ```
 
-   This will install the required development tools (Husky, Prettier, Commitlint, etc.).
+3. プロジェクトに合わせて設定を更新する
+   - `README.md` をプロジェクトの説明に書き換える
+   - `apm.yml` の `name` や依存パッケージ・MCP を更新する
+   - `AGENTS.md` にプロジェクト固有のルールを追記する
 
-4. **Set up Git LFS** (required for large file management)
+## コマンド
 
-   ```bash
-   # Install Git LFS (one-time setup per machine)
-   brew install git-lfs  # macOS
-   # or download from https://git-lfs.github.com/ for other platforms
+利用可能なタスクは [mise.toml](mise.toml) を参照（`mise tasks` でも一覧表示可能）。
 
-   # Initialize Git LFS (one-time setup per machine)
-   git lfs install
+```bash
+mise run format
+mise run lint
+```
 
-   # Pull LFS files from the repository
-   git lfs pull
-   ```
+## ライセンス
 
-   This project uses Git LFS to manage large files like images, videos, and binaries. The following file types are tracked:
-   - Images: `*.png`, `*.jpg`, `*.jpeg`, `*.gif`, `*.ico`
-   - Documents: `*.pdf`
-   - Archives: `*.zip`, `*.gz`, `*.tar`
-   - Binaries: `*.exe`, `*.dll`, `*.so`, `*.dylib`
-
-5. **Customize for your project**
-   - Update this README.md with your project details
-   - Modify `.devcontainer/devcontainer.example.json` and rename to `devcontainer.json`
-   - Add your source code to the `src/` directory
-   - Configure GitHub workflows in `.github/workflows/`
-
-## DevContainer Setup
-
-This template includes a DevContainer configuration for consistent development environments:
-
-1. Copy `.devcontainer/devcontainer.example.json` to `.devcontainer/devcontainer.json`
-2. Customize the configuration as needed
-3. Open in VS Code and select "Reopen in Container"
-
-## Customization
-
-### Issue Templates
-
-Edit `.github/ISSUE_TEMPLATE/task.md` to match your project's needs.
-
-### Pull Request Template
-
-Modify `.github/PULL_REQUEST_TEMPLATE.md` for your workflow requirements.
-
-### VS Code Extensions
-
-Update `.vscode/extensions.json` with extensions specific to your project type.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## License
-
-This template is provided as-is for creating new projects. Add your own license file as needed.
+[LICENSE](LICENSE) を参照。
