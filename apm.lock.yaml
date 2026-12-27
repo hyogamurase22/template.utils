@@ -24,7 +24,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+  content_hash: sha256:ecdc30e7a987ef71a6de70bb6e3741556c709ce6c50f743e011112fcc299fb17
 - kind: project-relative
   target: claude
   value: .claude/skills/bootstrap
@@ -42,12 +42,12 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+  content_hash: sha256:ecdc30e7a987ef71a6de70bb6e3741556c709ce6c50f743e011112fcc299fb17
 local_deployed_files:
 - .agents/skills/bootstrap
 - .agents/skills/bootstrap/SKILL.md
 - .claude/skills/bootstrap
 - .claude/skills/bootstrap/SKILL.md
 local_deployed_file_hashes:
-  .agents/skills/bootstrap/SKILL.md: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
-  .claude/skills/bootstrap/SKILL.md: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+  .agents/skills/bootstrap/SKILL.md: sha256:ecdc30e7a987ef71a6de70bb6e3741556c709ce6c50f743e011112fcc299fb17
+  .claude/skills/bootstrap/SKILL.md: sha256:ecdc30e7a987ef71a6de70bb6e3741556c709ce6c50f743e011112fcc299fb17
