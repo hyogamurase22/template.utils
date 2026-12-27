@@ -1,0 +1,53 @@
+lockfile_version: '4'
+apm_version: 0.40.0
+manifest_targets:
+- antigravity
+- claude
+- codex
+- opencode
+dependencies: []
+deployments:
+- kind: project-relative
+  target: antigravity
+  value: .agents/skills/bootstrap
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: antigravity
+  value: .agents/skills/bootstrap/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/bootstrap
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/bootstrap/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+local_deployed_files:
+- .agents/skills/bootstrap
+- .agents/skills/bootstrap/SKILL.md
+- .claude/skills/bootstrap
+- .claude/skills/bootstrap/SKILL.md
+local_deployed_file_hashes:
+  .agents/skills/bootstrap/SKILL.md: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4
+  .claude/skills/bootstrap/SKILL.md: sha256:7de6120f0ebf00d71efc7af3aaf221eb9c65117eb2b6f3b998e255445765dfe4

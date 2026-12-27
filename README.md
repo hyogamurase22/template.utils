@@ -29,10 +29,7 @@
    apm install
    ```
 
-3. プロジェクトに合わせて設定を更新する
-   - `README.md` をプロジェクトの説明に書き換える
-   - `apm.yml` の `name` や依存パッケージ・MCP を更新する
-   - `AGENTS.md` にプロジェクト固有のルールを追記する
+3. AI エージェントで `/bootstrap` を実行し、プロジェクト情報・`apm.yml`・`mise.toml`・`README.md`・GitHub 設定を初期化する
 
 ## コマンド
 
