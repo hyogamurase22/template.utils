@@ -29,7 +29,7 @@
    apm install
    ```
 
-3. AI エージェントで `/bootstrap` を実行し、プロジェクト情報・`apm.yml`・`mise.toml`・`README.md`・GitHub 設定を初期化する
+3. AI エージェントで `/bootstrap` を実行し、プロジェクト名と概要を反映し、GitHub の初期設定を行う
 
 ## コマンド
 
