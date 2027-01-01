@@ -39,7 +39,3 @@
 mise run format
 mise run lint
 ```
-
-## ライセンス
-
-[LICENSE](LICENSE) を参照。
